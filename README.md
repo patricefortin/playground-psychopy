@@ -3,6 +3,9 @@
 ## Notes on installing psychopy on Debian 12
 
 ```
+Install debian packages
+	sudo apt-get install libwebkitgtk libgtk-3-dev build-essential portaudio19-dev libsndfile1-dev libportmidi-dev
+
 Build wxWidgets 3.2.7
 	git clone --branch v3.2.7 --depth 1 https://github.com/wxWidgets/wxWidgets.git wxWidgets3.2.7
 	cd wxWidgets3.2.7/
